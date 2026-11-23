@@ -200,3 +200,8 @@ Mide CLIC a Luma, no PAGO (el pago vive en Luma, caja negra). Cierre pendiente: 
 - Pod facade data-id JWgIL5Cl47o (episodio 45).
 - Foto speaker-faria.jpg (640x640): la que Hernán subió al chat el 17 nov (recorte del círculo; las esquinas negras las tapa el border-radius).
 - 17 nov (2): Faria sube a IV, Bilbao baja a V (Hernán: 'Faria arriba de Bilbao'). Orden: Delgado, Mastronardi, Pathy, Faria, Bilbao.
+
+## Update 23 nov 2026 — María Clara Posada (senadora) invitada VI
+- Orden: I Delgado (por confirmar) · II Mastronardi · III Pathy · IV Faria · V Bilbao · VI Posada. Hernán no dio ranking → al final.
+- Copy desde fuentes públicas (perfil Centro Democrático, Senado, El Colombiano, IFM, Agencia PI): senadora 2026–2030 por el Centro Democrático, Comisión Primera, posesionada 20 jul 2026; abogada, magíster en Ciencia Política y Estudios Internacionales; 13 años asesora de política pública; columnista de El Colombiano; demanda contra traslado presupuestal (artículos suspendidos); agenda: libertad económica, emprendimiento, Estado austero, ley de crecimiento. Tono descriptivo, sin tomar partido. X: @MaclaPosada. No se encontró LinkedIn ni episodio en el podcast → card sin bloque .pod.
+- Foto speaker-posada.jpg (640x640): la que Hernán subió al chat el 23 nov.
