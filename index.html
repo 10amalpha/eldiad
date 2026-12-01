@@ -1233,6 +1233,27 @@ src="https://www.facebook.com/tr?id=27858108270474533&ev=PageView&noscript=1"
 
 </main>
 <script>
+(function(){
+  var keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  var incoming=new URLSearchParams(location.search);
+  var pass=new URLSearchParams();
+  keys.forEach(function(k){
+    var v=incoming.get(k);
+    if(v) pass.set(k,v);
+  });
+  if(!pass.toString()) return;
+  var anchors=document.querySelectorAll('a[href^="https://luma.com/10ampro"]');
+  Array.prototype.forEach.call(anchors,function(a){
+    try{
+      var u=new URL(a.href);
+      keys.forEach(function(k){ u.searchParams.delete(k); });
+      pass.forEach(function(v,k){ u.searchParams.set(k,v); });
+      a.href=u.toString();
+    }catch(e){}
+  });
+})();
+</script>
+<script>
 document.querySelectorAll('.pod .frame, .talks .frame').forEach(function(f){
   f.addEventListener('click', function(){
     if (f.dataset.loaded) return;
