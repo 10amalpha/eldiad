@@ -205,3 +205,11 @@ Mide CLIC a Luma, no PAGO (el pago vive en Luma, caja negra). Cierre pendiente: 
 - Orden: I Delgado (por confirmar) · II Mastronardi · III Pathy · IV Faria · V Bilbao · VI Posada. Hernán no dio ranking → al final.
 - Copy desde fuentes públicas (perfil Centro Democrático, Senado, El Colombiano, IFM, Agencia PI): senadora 2026–2030 por el Centro Democrático, Comisión Primera, posesionada 20 jul 2026; abogada, magíster en Ciencia Política y Estudios Internacionales; 13 años asesora de política pública; columnista de El Colombiano; demanda contra traslado presupuestal (artículos suspendidos); agenda: libertad económica, emprendimiento, Estado austero, ley de crecimiento. Tono descriptivo, sin tomar partido. X: @MaclaPosada. No se encontró LinkedIn ni episodio en el podcast → card sin bloque .pod.
 - Foto speaker-posada.jpg (640x640): la que Hernán subió al chat el 23 nov.
+
+## Update 24 dic 2026 — Checkout embebido de Luma + X Pixel
+- Los 5 botones "Reservar" abren el checkout de Luma sobre la página (embed.lu.ma/checkout-button.js, el script debe conservar id="luma-checkout"): General evt-sVFm9jAJwQ7iQhF, Gold evt-HAYWy4LGsAU41kh. "Quiero saberlo primero" sigue como enlace normal a luma.com/10ampro.
+- checkout-button.js pisa onclick: el evento `reservar` va por addEventListener y lee `data-cta`. No volver a poner onclick inline en esos botones.
+- data-luma-utm-source le gana al utm_source de la URL en el script de Luma: si la visita trae utm_source, la página lo copia a ese atributo; si no, queda eldiad_landing. twclid también pasa a los enlaces.
+- X Pixel rk9tv en head. Listener luma:purchase → X Purchase (solo pagas, dedupe por transaction_id).
+- PENDIENTE: reemplazar REPLACE_WITH_DIAD_PURCHASE_EVENT_ID en index.html por el ID real del evento de X; hasta entonces las compras no cuentan en X Ads.
+- Andrés Bilbao figura como "ex Rappi", nunca fundador/cofundador de Rappi.
