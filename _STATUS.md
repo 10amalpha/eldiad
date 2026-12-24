@@ -211,5 +211,5 @@ Mide CLIC a Luma, no PAGO (el pago vive en Luma, caja negra). Cierre pendiente: 
 - checkout-button.js pisa onclick: el evento `reservar` va por addEventListener y lee `data-cta`. No volver a poner onclick inline en esos botones.
 - data-luma-utm-source le gana al utm_source de la URL en el script de Luma: si la visita trae utm_source, la página lo copia a ese atributo; si no, queda eldiad_landing. twclid también pasa a los enlaces.
 - X Pixel rk9tv en head. Listener luma:purchase → X Purchase (solo pagas, dedupe por transaction_id).
-- PENDIENTE: reemplazar REPLACE_WITH_DIAD_PURCHASE_EVENT_ID en index.html por el ID real del evento de X; hasta entonces las compras no cuentan en X Ads.
+- Evento Purchase de X: tw-rk9tv-roetw (puesto el 24 dic 2026).
 - Andrés Bilbao figura como "ex Rappi", nunca fundador/cofundador de Rappi.
