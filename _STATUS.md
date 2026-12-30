@@ -213,3 +213,9 @@ Mide CLIC a Luma, no PAGO (el pago vive en Luma, caja negra). Cierre pendiente: 
 - X Pixel rk9tv en head. Listener luma:purchase → X Purchase (solo pagas, dedupe por transaction_id).
 - Evento Purchase de X: tw-rk9tv-roetw (puesto el 24 dic 2026).
 - Andrés Bilbao figura como "ex Rappi", nunca fundador/cofundador de Rappi.
+
+## Update 30 dic 2026 — General sube a USD 250 (Fase 2) el 1 ene 2027
+- Cambio automático en el cliente: script en head agrega `html.fase2` desde 2027-01-01T00:00-05:00. Clases `.solo-f1` / `.solo-f2` muestran cada versión (precio, nota y botón final); la escalera resalta `.f1` o `.f2`.
+- Metas OG/description dicen ambos precios con sus fechas (los bots no corren JS).
+- Solo visual: el precio que cobra Luma se cambia en Luma, no aquí.
+- Para la fase final (350): repetir el patrón con otra fecha.
